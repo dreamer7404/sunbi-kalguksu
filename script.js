@@ -14,14 +14,3 @@ mainNav.querySelectorAll('a').forEach((link) => {
     navToggle.setAttribute('aria-expanded', 'false');
   });
 });
-
-const heroVideo = document.getElementById('hero-video');
-if (heroVideo) {
-  const playlist = ['assets/video/promo-1.mp4', 'assets/video/promo-2.mp4'];
-  let current = 0;
-  heroVideo.addEventListener('ended', () => {
-    current = (current + 1) % playlist.length;
-    heroVideo.src = playlist[current];
-    heroVideo.play();
-  });
-}

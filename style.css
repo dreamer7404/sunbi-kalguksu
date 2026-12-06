@@ -171,7 +171,7 @@ img { max-width: 100%; }
   background: var(--ink);
 }
 
-.hero-video {
+.hero-bg {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -312,6 +312,27 @@ img { max-width: 100%; }
   font-family: 'Nanum Myeongjo', serif;
   font-size: 15px;
   color: var(--ink-soft);
+}
+
+/* Videos */
+.videos {
+  border-top: 1px solid var(--line);
+}
+
+.video-gallery {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.video-card {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--ink);
 }
 
 /* Menu */
@@ -612,6 +633,7 @@ img { max-width: 100%; }
   .signature-text { text-align: center; }
   .signature-photo { flex: none; width: 100%; max-width: 320px; }
   .store-gallery { grid-template-columns: 1fr; }
+  .video-gallery { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 720px) {
