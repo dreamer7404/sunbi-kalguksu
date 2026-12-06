@@ -14,3 +14,14 @@ mainNav.querySelectorAll('a').forEach((link) => {
     navToggle.setAttribute('aria-expanded', 'false');
   });
 });
+
+document.querySelectorAll('.video-thumb').forEach((thumb) => {
+  const video = thumb.querySelector('video');
+  const playButton = thumb.querySelector('.video-play');
+  playButton.addEventListener('click', () => {
+    thumb.classList.add('is-playing');
+    video.controls = true;
+    video.muted = false;
+    video.play();
+  });
+});

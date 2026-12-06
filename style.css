@@ -327,12 +327,48 @@ img { max-width: 100%; }
   gap: 24px;
 }
 
+.video-thumb {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--ink);
+}
+
 .video-card {
   display: block;
   width: 100%;
-  border-radius: var(--radius);
-  border: 1px solid var(--line);
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   background: var(--ink);
+}
+
+.video-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: rgba(43, 36, 28, 0.45);
+  color: #fff;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.video-play:hover {
+  background: var(--brick);
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.video-thumb.is-playing .video-play {
+  display: none;
 }
 
 /* Menu */
