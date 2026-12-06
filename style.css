@@ -595,6 +595,15 @@ img { max-width: 100%; }
   opacity: 0.7;
 }
 
+.visitor-counter {
+  margin-top: 10px;
+  opacity: 0.85;
+}
+
+.visitor-counter img {
+  vertical-align: middle;
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .menu-grid { grid-template-columns: repeat(2, 1fr); }
