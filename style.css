@@ -530,6 +530,51 @@ img { max-width: 100%; }
   white-space: nowrap;
 }
 
+/* FAQ */
+.faq {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  padding: 18px 22px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-family: 'Nanum Myeongjo', serif;
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 700;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::before {
+  content: "Q. ";
+  color: var(--brick);
+}
+
+.faq-item p {
+  margin: 12px 0 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
 /* Location */
 .location-content {
   display: grid;
