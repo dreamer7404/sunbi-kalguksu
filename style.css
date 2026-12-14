@@ -482,52 +482,63 @@ img { max-width: 100%; }
 }
 
 .review-grid {
-  display: flex;
-  flex-direction: column;
-  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1000px;
   margin: 0 auto;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
 }
 
 .review-card {
   display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 18px 24px;
-  border-bottom: 1px solid var(--line);
-  transition: background 0.15s ease;
-}
-
-.review-grid .review-card:last-child {
-  border-bottom: none;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(43, 36, 28, 0.14);
+}
+
+.review-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
   background: var(--paper-deep);
 }
 
-.review-icon {
-  font-size: 22px;
-  flex: 0 0 auto;
+.review-thumb--instagram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #fff;
+  background: linear-gradient(135deg, #4f5bd5, #962fbf, #d62976, #fa7e1e, #feda75);
+}
+
+.review-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
 }
 
 .review-platform {
   font-family: 'Nanum Myeongjo', serif;
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1.4;
   color: var(--ink);
-  flex: 1 1 auto;
-  text-align: left;
 }
 
 .review-cta {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--brick);
   font-weight: 500;
-  flex: 0 0 auto;
-  white-space: nowrap;
 }
 
 /* FAQ */
@@ -709,6 +720,7 @@ img { max-width: 100%; }
 /* Responsive */
 @media (max-width: 860px) {
   .menu-grid { grid-template-columns: repeat(2, 1fr); }
+  .review-grid { grid-template-columns: repeat(2, 1fr); }
   .location-content { grid-template-columns: 1fr; }
   .signature-inner { flex-direction: column; text-align: center; }
   .signature-text { text-align: center; }
@@ -744,4 +756,5 @@ img { max-width: 100%; }
 @media (max-width: 480px) {
   .menu-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
   .menu-card { padding: 22px 14px; }
+  .review-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
 }
